@@ -14,7 +14,7 @@
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas na PUC Minas**.
 
-Atualmente, sou **estagiária em Digital Solutions na EloGroup** e atuo como **Product Owner na COMP**, empresa júnior de tecnologia da PUC Minas.
+Atualmente, sou **estagiária em Digital Solutions na EloGroup**.
 
 Gosto de conectar tecnologia, produto e negócios para transformar necessidades em soluções digitais.
 
