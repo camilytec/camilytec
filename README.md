@@ -35,7 +35,10 @@ Gosto de conectar tecnologia, produto e negócios para transformar necessidades 
 **Ferramentas**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,jenkins"/>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,jenkins,azure"/>
+  <img src="https://cdn.simpleicons.org/flyway" width="48" height="48" alt="Flyway"/>
+  <img src="https://cdn.simpleicons.org/azuredevops" width="48" height="48" alt="Azure DevOps"/>
+  <img src="https://cdn.simpleicons.org/signoz" width="48" height="48" alt="SigNoz"/>
 </p>
 
 **Banco de dados**
